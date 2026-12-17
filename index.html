@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>TCS NQT Aptitude Sprint: 45 days, 45 minutes a day</title>
+<meta name="claude:search" content="A 45-day aptitude study plan for the TCS NQT and other service-company placement tests, 45 minutes a day: numerical ability, reasoning, verbal ability, then timed mocks. Each day lists free videos and practice sets with tick boxes, and progress is kept in the browser. Like a study tracker or syllabus checklist for placement aptitude.">
+<meta name="description" content="45-day TCS NQT aptitude plan, 45 minutes a day: numerical, reasoning, verbal and mocks. Free videos and practice sets.">
+<style>
+:root{
+  --bg:#f6f5f1;--card:#ffffff;--ink:#1d2430;--soft:#5b6472;--line:#e3e1da;
+  --acc:#1f6f6b;--acc2:#e7f2f1;--done:#2e7d4f;--warn:#b3261e;--tag:#6a3fb5;--tag2:#f1ebfa;
+}
+@media (prefers-color-scheme:dark){:root{
+  --bg:#12161c;--card:#1a2029;--ink:#e8ebf0;--soft:#9aa4b2;--line:#2a323d;
+  --acc:#5cc2bb;--acc2:#1d3332;--done:#6fd19a;--warn:#ff8a80;--tag:#b99af0;--tag2:#2a2240;
+}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.5 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+a{color:var(--acc)}
+.wrap{max-width:860px;margin:0 auto;padding:20px 16px 80px}
+h1{font-size:28px;line-height:1.2;margin:8px 0 4px;letter-spacing:-.01em}
+.sub{color:var(--soft);margin:0 0 12px}
+.credit{background:var(--card);border:1px solid var(--line);border-left:4px solid var(--acc);border-radius:10px;padding:10px 12px;font-size:14px;margin:12px 0}
+.tiles{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin:14px 0}
+.tile{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:10px}
+.tile b{display:block;font-size:22px}
+.tile span{color:var(--soft);font-size:12px}
+.bar{height:10px;background:var(--line);border-radius:99px;overflow:hidden;margin:6px 0 14px}
+.bar i{display:block;height:100%;background:var(--acc);width:0;transition:width .3s}
+.box{background:var(--card);border:1px solid var(--line);border-radius:10px;margin:10px 0}
+.box>summary{cursor:pointer;padding:10px 12px;font-weight:600}
+.box .in{padding:0 14px 12px;font-size:14px}
+.box ol,.box ul{padding-left:20px;margin:6px 0}
+.row{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:10px 0}
+button{font:inherit;font-size:13px;border:1px solid var(--line);background:var(--card);color:var(--ink);border-radius:99px;padding:6px 12px;cursor:pointer}
+button.on{background:var(--acc);border-color:var(--acc);color:#fff}
+input[type=date]{font:inherit;font-size:13px;padding:5px 8px;border:1px solid var(--line);border-radius:8px;background:var(--card);color:var(--ink)}
+.ph{margin:22px 0 8px;font-size:13px;text-transform:uppercase;letter-spacing:.08em;color:var(--soft);display:flex;justify-content:space-between}
+details.day{background:var(--card);border:1px solid var(--line);border-radius:10px;margin:6px 0}
+details.day>summary{list-style:none;cursor:pointer;padding:10px 12px;display:flex;gap:10px;align-items:center}
+details.day>summary::-webkit-details-marker{display:none}
+.dn{font-weight:700;min-width:58px;color:var(--acc)}
+.dt{flex:1}
+.dt small{display:block;color:var(--soft);font-size:12px}
+.cnt{font-size:12px;color:var(--soft);white-space:nowrap}
+.tag{font-size:11px;border-radius:99px;padding:1px 8px;background:var(--tag2);color:var(--tag);white-space:nowrap}
+details.day.full{opacity:.62}
+details.day.full .dn{color:var(--done)}
+details.day.today{outline:2px solid var(--acc)}
+.sec{padding:2px 14px 10px}
+.sec h4{margin:8px 0 4px;font-size:12px;text-transform:uppercase;letter-spacing:.06em;color:var(--soft)}
+label.it{display:flex;gap:8px;align-items:flex-start;padding:4px 0}
+label.it input{margin-top:4px;width:17px;height:17px;accent-color:var(--acc);flex:none}
+label.it.ck a,label.it.ck span.tx{text-decoration:line-through;color:var(--soft)}
+.note{background:var(--acc2);border-radius:8px;padding:8px 10px;font-size:14px;margin:8px 0 4px}
+.hide-done details.day.full{display:none}
+textarea{width:100%;min-height:70px;font:12px/1.4 ui-monospace,monospace;border:1px solid var(--line);border-radius:8px;background:var(--bg);color:var(--ink);padding:8px}
+.foot{color:var(--soft);font-size:13px;margin-top:30px;border-top:1px solid var(--line);padding-top:12px}
+.warn{color:var(--warn);font-size:13px}
+pre.flow{font:12px/1.35 ui-monospace,monospace;background:var(--bg);border-radius:8px;padding:8px;overflow-x:auto}
+@media (max-width:560px){.tiles{grid-template-columns:repeat(2,1fr)} h1{font-size:23px}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<h1>TCS NQT Aptitude Sprint: 45 days</h1>
+<p class="sub">45 minutes a day for about 6 and a half weeks. Surface-level aptitude that gets the job done for the TCS NQT Foundation section, and for Infosys, Wipro, Accenture, Cognizant and Capgemini tests, which ask the same core topics. 39 free videos, 64 free practice sets and guides, 9 timed test and mock days.</p>
+
+<div class="credit">
+Built from the best free material: <a href="https://www.youtube.com/playlist?list=PLpyc33gOcbVBvdfzlSn97a1TlfysSPwm-" target="_blank" rel="noopener">CareerRide</a> (TCS NQT numerical, reasoning and verbal video series), <a href="https://www.indiabix.com/" target="_blank" rel="noopener">IndiaBix</a> (topic practice and online tests), <a href="https://prepinsta.com/tcs-nqt/" target="_blank" rel="noopener">PrepInsta</a> (TCS NQT pattern questions) and <a href="https://www.geeksforgeeks.org/" target="_blank" rel="noopener">GeeksforGeeks</a> (latest pattern). This page only links to them. All content belongs to its creators.
+</div>
+
+<div class="tiles">
+  <div class="tile"><b id="sDays">0</b><span>days complete / 45</span></div>
+  <div class="tile"><b id="sVid">0</b><span>videos watched / 39</span></div>
+  <div class="tile"><b id="sRead">0</b><span>practice sets done / 64</span></div>
+  <div class="tile"><b id="sDes">0</b><span>test and mock days / 9</span></div>
+</div>
+<div class="bar"><i id="bar"></i></div>
+
+<details class="box">
+<summary>How a day works (45 minutes)</summary>
+<div class="in">
+<pre class="flow">Watch (25-30 min at 1.5x)  >  Practice 10 questions (15 min)  >  tick the boxes</pre>
+<ol>
+<li><b>Why 45 minutes:</b> aptitude is learned by solving, not by watching. 30 minutes leaves no time to practice, and 1 hour is hard to keep up with DSA and projects. 45 minutes fits one method plus 10 questions.</li>
+<li><b>Days 1 to 22, Numerical ability:</b> number system, percentages, profit and loss, ratio, averages, time and work, speed and distance, interest, probability, data interpretation.</li>
+<li><b>Days 23 to 32, Reasoning ability:</b> series, coding-decoding, blood relations, directions, seating, syllogism, statements, visual reasoning.</li>
+<li><b>Days 33 to 38, Verbal ability:</b> grammar and error spotting, sentence completion, reading passages, email writing.</li>
+<li><b>Days 39 to 45, Mocks and test day:</b> timed section tests, an advanced quant and reasoning day, a full mock, weak spots, and a test-day plan.</li>
+<li><b>Timed tests are built in:</b> each phase ends with a test (tagged <span class="tag">Mock</span>). Use a timer: about 1 minute per question, like the real test.</li>
+<li><b>Every 7th day:</b> a light review day. Redo wrong questions, read your Formula Sheet.</li>
+<li><b>Stop the video once you get the method.</b> You do not need to watch every example. The practice is what counts.</li>
+<li><b>Keep one notebook</b> called Formula Sheet. Every shortcut and formula goes there. It becomes your last-week revision book.</li>
+<li><b>Best start:</b> pick a Monday so review days fall on Sundays.</li>
+</ol>
+</div>
+</details>
+
+<details class="box">
+<summary>What this plan skips on purpose</summary>
+<div class="in">
+<ol>
+<li><b>The coding section of TCS NQT:</b> your DSA plan covers it. On day 44 you only look at a few past TCS coding questions.</li>
+<li><b>Deep and rare topics:</b> logarithms, surds, stocks and shares, races and games, and heavy geometry. They rarely show up in the Foundation section, so they are left out.</li>
+<li><b>Long mock series and paid test packs:</b> 1 full mock plus section tests is enough for a surface-level goal. Do more free mocks only if you have time.</li>
+</ol>
+<p><b>Test pattern (TCS NQT, 2026):</b> Foundation: Verbal 25 Q in 25 min, Reasoning 20 Q in 25 min, Numerical 20 Q in 25 min. Advanced: quant and reasoning about 15 Q in 25 min, then 2 coding questions in 90 min. No negative marking. You cannot go back to a section after it ends.</p>
+<p><b>Interview one-liner:</b> Aptitude tests check how fast and how accurately you think under a timer, so the trick is to learn one method per topic and practice it until it is quick.</p>
+</div>
+</details>
+
+<details class="box">
+<summary>Is my progress public?</summary>
+<div class="in">
+<p>No. Your ticks are saved only in this browser on this device (localStorage). They are not saved in the GitHub repo. Anyone else who opens this page starts with zero ticks and cannot see yours.</p>
+<p>Switching phone or laptop? Use <b>Backup</b> to copy a code, then <b>Restore</b> on the other device. Clearing browser data erases ticks, so take a backup now and then.</p>
+</div>
+</details>
+
+<div class="row">
+  <label for="start" style="font-size:13px">Start date:</label>
+  <input type="date" id="start">
+  <span id="startWarn" class="warn"></span>
+</div>
+<div class="row" id="chips"></div>
+<div class="row">
+  <button id="goBtn">Go to current day</button>
+  <button id="hideBtn">Hide done days</button>
+  <button id="backupBtn">Backup</button>
+  <button id="restoreBtn">Restore</button>
+  <button id="resetBtn">Reset</button>
+</div>
+<div id="bk" style="display:none" class="box"><div class="in" style="padding-top:12px">
+  <div id="bkMsg" style="font-size:13px;margin-bottom:6px"></div>
+  <textarea id="bkText"></textarea>
+  <div class="row"><button id="bkApply" style="display:none">Load this backup</button><button id="bkClose">Close</button></div>
+</div></div>
+
+<div id="list"></div>
+
+<div class="foot">
+Videos are free on YouTube and belong to their creator, CareerRide. Practice: <a href="https://www.indiabix.com/" target="_blank" rel="noopener">IndiaBix</a> and <a href="https://prepinsta.com/tcs-nqt/" target="_blank" rel="noopener">PrepInsta</a>. Test pattern from <a href="https://www.geeksforgeeks.org/competitive-exam-experiences/tcs-nqt-exam-preparation-and-guide/" target="_blank" rel="noopener">GeeksforGeeks</a>. The test pattern can change, so check the official TCS NextStep notice before your test. Links checked on 17 Dec 2026.
+</div>
+</div>
+
+<script>
+const DATA = [{"ph":0,"top":"Know the test, then number system","v":[{"id":"vsBpWgNYjtQ","t":"CareerRide: Problems on numbers (watch at 1.5x, stop once you get the method)"}],"r":[{"t":"GfG: TCS NQT pattern and syllabus (updated 2026)","u":"https://www.geeksforgeeks.org/competitive-exam-experiences/tcs-nqt-exam-preparation-and-guide/"},{"t":"IndiaBix: Numbers practice","u":"https://www.indiabix.com/aptitude/numbers/"}],"x":[{"t":"Write the test map on page 1 of a notebook called Formula Sheet: Verbal 25 Q in 25 min, Reasoning 20 Q in 25 min, Numerical 20 Q in 25 min, then Advanced."}],"note":"No negative marking in TCS NQT. So never leave a question blank: guess and move on.","n":1},{"ph":0,"top":"HCF and LCM","v":[{"id":"xyyejJYeILM","t":"CareerRide: HCF and LCM (70 min, watch at 1.5x)"}],"r":[{"t":"IndiaBix: HCF and LCM practice","u":"https://www.indiabix.com/aptitude/problems-on-hcf-and-lcm/"}],"x":[{"t":"Do 10 questions on the practice page. Timer on: about 1 minute per question. Mark the ones you got wrong."},{"t":"Formula Sheet: HCF x LCM = product of 2 numbers. Write the 'bells ring together' trick."}],"note":"","n":2},{"ph":0,"top":"Fractions, decimals and fast calculation","v":[{"id":"tnc9ojITRg4","t":"CareerRide: Fractions and decimals (46 min, watch at 1.5x)"}],"r":[{"t":"IndiaBix: Simplification practice","u":"https://www.indiabix.com/aptitude/simplification/"},{"t":"IndiaBix: Decimal fraction practice","u":"https://www.indiabix.com/aptitude/decimal-fraction/"}],"x":[{"t":"Do 10 questions on the practice page. Timer on: about 1 minute per question. Mark the ones you got wrong."},{"t":"Learn by heart: squares up to 30 and fraction-to-percent (1/8 = 12.5%, 1/6 = 16.66%, up to 1/12)."}],"note":"","n":3},{"ph":0,"top":"Percentages","v":[{"id":"RWdNhJWwzSs","t":"CareerRide: Percentage (52 min, watch at 1.5x)"}],"r":[{"t":"IndiaBix: Percentage practice","u":"https://www.indiabix.com/aptitude/percentage/"}],"x":[{"t":"Do 10 questions on the practice page. Timer on: about 1 minute per question. Mark the ones you got wrong."},{"t":"Formula Sheet: successive change a and b gives a + b + ab/100."}],"note":"Percent is the base of profit, interest and data questions. Spend a little extra here.","n":4},{"ph":0,"top":"Profit, loss and discount","v":[{"id":"T2odvmxqi1I","t":"CareerRide: Profit and loss (54 min, watch at 1.5x)"}],"r":[{"t":"PrepInsta: TCS NQT profit and loss","u":"https://prepinsta.com/tcs-nqt/placement-papers/aptitude-questions/profit-loss/"},{"t":"IndiaBix: Profit and loss practice","u":"https://www.indiabix.com/aptitude/profit-and-loss/"}],"x":[{"t":"Do 10 questions on the practice page. Timer on: about 1 minute per question. Mark the ones you got wrong."}],"note":"","n":5},{"ph":0,"top":"Ratio, proportion and partnership","v":[{"id":"jfoJBivWlnQ","t":"CareerRide: Ratio and proportion (58 min, watch at 1.5x)"}],"r":[{"t":"IndiaBix: Ratio and proportion practice","u":"https://www.indiabix.com/aptitude/ratio-and-proportion/"},{"t":"IndiaBix: Partnership practice","u":"https://www.indiabix.com/aptitude/partnership/"}],"x":[{"t":"Do 10 questions on the practice page. Timer on: about 1 minute per question. Mark the ones you got wrong."},{"t":"Partnership in one line: profit is shared in the ratio of money x time."}],"note":"","n":6},{"ph":0,"top":"Weekly review (light day)","v":[],"r":[],"x":[{"t":"Redo all the questions you got wrong this week, without the timer."},{"t":"Read your Formula Sheet once."}],"note":"Light day. 20 to 30 minutes is enough, but do not skip it.","n":7},{"ph":0,"top":"Mixtures and alligation","v":[{"id":"OKSJDDAyqP0","t":"CareerRide: Mixture and alligation (61 min, watch at 1.5x)"}],"r":[{"t":"PrepInsta: TCS NQT alligations and mixtures","u":"https://prepinsta.com/tcs-nqt/placement-papers/aptitude-questions/allegations-and-mixtures/"},{"t":"IndiaBix: Alligation practice","u":"https://www.indiabix.com/aptitude/alligation-or-mixture/"}],"x":[{"t":"Do 10 questions on the practice page. Timer on: about 1 minute per question. Mark the ones you got wrong."},{"t":"Draw the alligation cross on your Formula Sheet."}],"note":"","n":8},{"ph":0,"top":"Averages","v":[{"id":"rhSxQ4ieAYc","t":"CareerRide: Averages (51 min, watch at 1.5x)"}],"r":[{"t":"PrepInsta: TCS NQT averages","u":"https://prepinsta.com/tcs-nqt/placement-papers/aptitude-questions/averages/"},{"t":"IndiaBix: Average practice","u":"https://www.indiabix.com/aptitude/average/"}],"x":[{"t":"Do 10 questions on the practice page. Timer on: about 1 minute per question. Mark the ones you got wrong."}],"note":"","n":9},{"ph":0,"top":"Problems on ages","v":[{"id":"tJHl73PBnwY","t":"CareerRide: Problems on ages (27 min)"}],"r":[{"t":"PrepInsta: TCS NQT problems on ages","u":"https://prepinsta.com/tcs-nqt/placement-papers/aptitude-questions/problem-on-ages/"},{"t":"IndiaBix: Ages practice","u":"https://www.indiabix.com/aptitude/problems-on-ages/"}],"x":[{"t":"Do 10 questions on the practice page. Timer on: about 1 minute per question. Mark the ones you got wrong."}],"note":"Short video today. Use the extra time to redo 5 wrong questions from this week.","n":10},{"ph":0,"top":"Time and work, pipes and cisterns","v":[{"id":"KE7tQf9spPg","t":"CareerRide: Time and work (43 min, watch at 1.5x)"}],"r":[{"t":"PrepInsta: TCS NQT work and time","u":"https://prepinsta.com/tcs-nqt/placement-papers/aptitude-questions/work-and-time/"},{"t":"IndiaBix: Pipes and cistern practice","u":"https://www.indiabix.com/aptitude/pipes-and-cistern/"}],"x":[{"t":"Do 10 questions on the practice page. Timer on: about 1 minute per question. Mark the ones you got wrong."},{"t":"Formula Sheet: the LCM method (total work = LCM of days). Pipes are the same idea, a leak is negative work."}],"note":"","n":11},{"ph":0,"top":"Speed, distance, trains and boats","v":[{"id":"jzNxXm5twx4","t":"CareerRide: Speed, distance and time (42 min, watch at 1.5x)"}],"r":[{"t":"PrepInsta: TCS NQT time, speed and distance","u":"https://prepinsta.com/tcs-nqt/placement-papers/aptitude-questions/time-speed-distance/"},{"t":"IndiaBix: Problems on trains practice","u":"https://www.indiabix.com/aptitude/problems-on-trains/"},{"t":"IndiaBix: Boats and streams practice","u":"https://www.indiabix.com/aptitude/boats-and-streams/"}],"x":[{"t":"Do 10 questions on the practice page. Timer on: about 1 minute per question. Mark the ones you got wrong."},{"t":"Formula Sheet: km/h to m/s is x 5/18. Train crossing a pole uses its own length, a platform adds both lengths."}],"note":"","n":12},{"ph":0,"top":"Simple and compound interest","v":[{"id":"jvRq87ZWzIk","t":"CareerRide: Simple interest (watch at 1.5x)"},{"id":"PbUZnzncmR4","t":"CareerRide: Compound interest (watch the first half at 1.5x)"}],"r":[{"t":"IndiaBix: Simple interest practice","u":"https://www.indiabix.com/aptitude/simple-interest/"},{"t":"IndiaBix: Compound interest practice","u":"https://www.indiabix.com/aptitude/compound-interest/"}],"x":[{"t":"Do 10 questions on the practice page. Timer on: about 1 minute per question. Mark the ones you got wrong."}],"note":"","n":13},{"ph":0,"top":"Weekly review (light day)","v":[],"r":[],"x":[{"t":"Redo all the questions you got wrong this week, without the timer."},{"t":"Read your Formula Sheet once."}],"note":"Light day. 20 to 30 minutes is enough, but do not skip it.","n":14},{"ph":0,"top":"Permutations and combinations","v":[{"id":"ETiRE7N7pEI","t":"CareerRide: Permutation and combination (watch at 1.5x)"}],"r":[{"t":"PrepInsta: TCS NQT permutations and combinations quiz","u":"https://prepinsta.com/tcs-nqt/placement-papers/aptitude-questions/permutation-and-combinations/quiz-1/"},{"t":"IndiaBix: Permutation and combination practice","u":"https://www.indiabix.com/aptitude/permutation-and-combination/"}],"x":[{"t":"Do 10 questions on the practice page. Timer on: about 1 minute per question. Mark the ones you got wrong."},{"t":"Ask yourself on every question: does order matter? Yes means nPr, no means nCr."}],"note":"TCS likes P and C and probability. Two days on them is worth it.","n":15},{"ph":0,"top":"Probability","v":[{"id":"ximxxERGSUc","t":"CareerRide: Probability (68 min, watch at 1.5x)"}],"r":[{"t":"IndiaBix: Probability practice","u":"https://www.indiabix.com/aptitude/probability/"}],"x":[{"t":"Do 10 questions on the practice page. Timer on: about 1 minute per question. Mark the ones you got wrong."},{"t":"Formula Sheet: cards (52, 4 suits, 12 face cards), 2 dice give 36 outcomes, coins give 2 to the power n."}],"note":"","n":16},{"ph":0,"top":"Series and progressions","v":[{"id":"G-gqX4Oo9PA","t":"CareerRide: Arithmetic progression (58 min, watch at 1.5x)"}],"r":[{"t":"PrepInsta: TCS NQT series and progressions quiz","u":"https://prepinsta.com/tcs-nqt/placement-papers/aptitude-questions/series-and-progressions/quiz-2/"},{"t":"IndiaBix: Odd man out and series","u":"https://www.indiabix.com/aptitude/odd-man-out-and-series/"}],"x":[{"t":"Do 10 questions on the practice page. Timer on: about 1 minute per question. Mark the ones you got wrong."},{"t":"Formula Sheet: nth term and sum for AP. Add GP: a times r to the power n-1."}],"note":"","n":17},{"ph":0,"top":"Geometry and mensuration","v":[{"id":"xwqUyOT-cmU","t":"CareerRide: Area and perimeter (53 min, watch at 1.5x)"}],"r":[{"t":"IndiaBix: Area practice","u":"https://www.indiabix.com/aptitude/area/"},{"t":"IndiaBix: Volume and surface area practice","u":"https://www.indiabix.com/aptitude/volume-and-surface-area/"}],"x":[{"t":"Do 10 questions on the practice page. Timer on: about 1 minute per question. Mark the ones you got wrong."},{"t":"Formula Sheet: area of triangle, circle, rectangle, and volume of cube, cylinder, cone, sphere."}],"note":"","n":18},{"ph":0,"top":"Clocks and calendars","v":[{"id":"edEvlh0tqzk","t":"CareerRide: Clocks (watch at 1.5x)"},{"id":"oxc4G14nyUY","t":"CareerRide: Calendar (watch at 1.5x)"}],"r":[{"t":"IndiaBix: Clock practice","u":"https://www.indiabix.com/aptitude/clock/"},{"t":"IndiaBix: Calendar practice","u":"https://www.indiabix.com/aptitude/calendar/"}],"x":[{"t":"Do 10 questions on the practice page. Timer on: about 1 minute per question. Mark the ones you got wrong."},{"t":"Formula Sheet: angle between hands = |30H - 5.5M|. Odd days: a normal year has 1, a leap year has 2."}],"note":"","n":19},{"ph":0,"top":"Data interpretation: pie and bar charts","v":[{"id":"fA8cQW-nmIw","t":"CareerRide: Pie chart (49 min, watch at 1.5x)"},{"id":"LEM2xQEVYGo","t":"CareerRide: Bar graph (only if time, at 1.5x)"}],"r":[{"t":"PrepInsta: TCS NQT data interpretation","u":"https://prepinsta.com/tcs-nqt/data-interpretation-questions/"},{"t":"IndiaBix: Bar charts practice","u":"https://www.indiabix.com/data-interpretation/bar-charts/"}],"x":[{"t":"Solve 1 full chart set (5 questions). Round numbers smartly: you need the closest option, not the exact value."}],"note":"","n":20},{"ph":0,"top":"Weekly review (light day)","v":[],"r":[],"x":[{"t":"Redo all the questions you got wrong this week, without the timer."},{"t":"Read your Formula Sheet once."}],"note":"Light day. 20 to 30 minutes is enough, but do not skip it.","n":21},{"ph":0,"top":"Statistics, then a numerical test","v":[{"id":"6Jrb4wEloCQ","t":"CareerRide: Statistics: mean, median, mode, variance (watch the first half at 1.5x)"}],"r":[{"t":"IndiaBix: Online aptitude test","u":"https://www.indiabix.com/online-test/aptitude-test/"}],"x":[{"t":"Take one online aptitude test. Write your score on the Formula Sheet cover. This is your starting score."}],"note":"End of the numerical part. Your score here tells you which 3 topics to redo on review days.","q":1,"n":22},{"ph":1,"top":"Number and letter series","v":[{"id":"gXBuL_FyahE","t":"CareerRide: Series, tricks and shortcuts (watch at 1.5x)"}],"r":[{"t":"PrepInsta: TCS NQT letter series","u":"https://prepinsta.com/tcs-nqt/logical-ability/letter-series/"},{"t":"IndiaBix: Series completion practice","u":"https://www.indiabix.com/verbal-reasoning/series-completion/"}],"x":[{"t":"Do 10 questions on the practice page. Timer on: about 1 minute per question. Mark the ones you got wrong."},{"t":"Write A=1 to Z=26 and the reverse (Z=1) on your sheet. Learn EJOTY (5, 10, 15, 20, 25)."}],"note":"","n":23},{"ph":1,"top":"Coding-decoding and symbols","v":[{"id":"wwN3mJ-b4FY","t":"CareerRide: Coding and decoding (watch at 1.5x)"}],"r":[{"t":"PrepInsta: TCS NQT coding-decoding","u":"https://prepinsta.com/tcs-nqt/logical-ability/coding-decoding/"},{"t":"PrepInsta: TCS NQT symbols and notations quiz","u":"https://prepinsta.com/tcs-nqt/logical-ability/symbols-and-notation/quiz-1/"}],"x":[{"t":"Do 10 questions on the practice page. Timer on: about 1 minute per question. Mark the ones you got wrong."}],"note":"","n":24},{"ph":1,"top":"Blood relations","v":[{"id":"LRdLhfDupMU","t":"CareerRide: Blood relations (watch at 1.5x)"}],"r":[{"t":"PrepInsta: TCS NQT blood relation","u":"https://prepinsta.com/tcs-nqt/logical-ability/blood-relation/"},{"t":"IndiaBix: Blood relation practice","u":"https://www.indiabix.com/verbal-reasoning/blood-relation-test/"}],"x":[{"t":"Do 10 questions on the practice page. Timer on: about 1 minute per question. Mark the ones you got wrong."},{"t":"Always draw a family tree: + for male, - for female, = for married."}],"note":"","n":25},{"ph":1,"top":"Direction sense","v":[{"id":"x0WkptLF6oE","t":"CareerRide: Direction sense test (watch at 1.5x)"}],"r":[{"t":"IndiaBix: Direction sense practice","u":"https://www.indiabix.com/verbal-reasoning/direction-sense-test/"}],"x":[{"t":"Do 10 questions on the practice page. Timer on: about 1 minute per question. Mark the ones you got wrong."},{"t":"Draw N, E, S, W at the top of every answer. Right turn from north faces east."}],"note":"","n":26},{"ph":1,"top":"Seating arrangement and puzzles","v":[{"id":"GYe98jwCn7g","t":"CareerRide: Seating arrangement (watch at 1.5x)"}],"r":[{"t":"IndiaBix: Seating arrangement practice","u":"https://www.indiabix.com/verbal-reasoning/seating-arrangement/"}],"x":[{"t":"Solve 2 seating sets. In circles, facing the centre means your left is clockwise."}],"note":"Seating sets eat time in the real test. If a set looks messy, leave it for the end.","n":27},{"ph":1,"top":"Weekly review (light day)","v":[],"r":[],"x":[{"t":"Redo 5 wrong reasoning questions. Draw one family tree and one seating diagram from memory."},{"t":"Read your Formula Sheet once."}],"note":"Light day. 20 to 30 minutes is enough, but do not skip it.","n":28},{"ph":1,"top":"Syllogism","v":[{"id":"knFLfSr35wU","t":"CareerRide: Syllogism (watch at 1.5x)"}],"r":[{"t":"IndiaBix: Syllogism practice","u":"https://www.indiabix.com/verbal-reasoning/syllogism/"}],"x":[{"t":"Do 10 questions on the practice page. Timer on: about 1 minute per question. Mark the ones you got wrong."},{"t":"Use Venn circles for every question. Check 'some' and 'all' carefully."}],"note":"","n":29},{"ph":1,"top":"Statements, conclusions and data sufficiency","v":[{"id":"8ZZp9LwXPDI","t":"CareerRide: Statement and conclusion (watch at 1.5x)"}],"r":[{"t":"PrepInsta: TCS NQT data sufficiency","u":"https://prepinsta.com/tcs-nqt/logical-ability/data-sufficiency/"},{"t":"IndiaBix: Data sufficiency practice","u":"https://www.indiabix.com/verbal-reasoning/data-sufficiency/"}],"x":[{"t":"Do 10 questions on the practice page. Timer on: about 1 minute per question. Mark the ones you got wrong."}],"note":"Data sufficiency: you do not solve the question, you only check if the data is enough.","n":30},{"ph":1,"top":"Visual reasoning and cube folding","v":[{"id":"t7zRboobwAA","t":"CareerRide: Non verbal analogy (watch at 1.5x)"}],"r":[{"t":"PrepInsta: TCS NQT visual reasoning","u":"https://prepinsta.com/tcs-nqt/logical-ability/visual-reasoning/"},{"t":"PrepInsta: TCS NQT cube folding and paper cuts","u":"https://prepinsta.com/tcs-nqt/logical-ability/cube-folding-paper-cuts/"}],"x":[{"t":"Do 10 picture questions. Look for one change at a time: rotation, count, shading."}],"note":"","n":31},{"ph":1,"top":"Reasoning test","v":[{"id":"QVYto63HRDk","t":"CareerRide: Puzzle test (optional, only if time)"}],"r":[{"t":"IndiaBix: Online logical reasoning test","u":"https://www.indiabix.com/online-test/logical-reasoning-test/"}],"x":[{"t":"Take one online reasoning test with a 25 minute timer. Write the score next to your numerical score."}],"note":"End of reasoning. Note your 3 weakest reasoning topics.","q":1,"n":32},{"ph":2,"top":"What TCS verbal asks now, and grammar basics","v":[{"id":"oXrt3JlKUs8","t":"CareerRide: TCS NQT verbal ability: new pattern and roadmap"},{"id":"yVpFFZVMymA","t":"CareerRide: Subject-verb agreement (watch at 1.5x)"}],"r":[{"t":"PrepInsta: TCS NQT error identification","u":"https://prepinsta.com/tcs-nqt/placement-papers/english-verbal/error-identification/"}],"x":[{"t":"Do 10 error-spotting questions. For each wrong one, write the grammar rule in one line."}],"note":"","n":33},{"ph":2,"top":"Sentence completion","v":[{"id":"bmVFWZzRcXY","t":"CareerRide: TCS NQT sentence completion, practice set 1"},{"id":"WWxj0JJN728","t":"CareerRide: TCS NQT sentence completion, practice set 2 (optional)"}],"r":[{"t":"PrepInsta: TCS NQT sentence completion","u":"https://prepinsta.com/tcs-nqt/placement-papers/english-verbal/sentence-completion/"},{"t":"IndiaBix: Selecting words practice","u":"https://www.indiabix.com/verbal-ability/selecting-words/"}],"x":[{"t":"Do 10 questions on the practice page. Timer on: about 1 minute per question. Mark the ones you got wrong."}],"note":"Read the whole sentence first. Look for clue words like 'but', 'although', 'because'.","n":34},{"ph":2,"top":"Weekly review (light day)","v":[],"r":[],"x":[{"t":"Redo your wrong verbal questions and read one passage out loud."},{"t":"Read your Formula Sheet once."}],"note":"Light day. 20 to 30 minutes is enough, but do not skip it.","n":35},{"ph":2,"top":"Passage recall: how it works","v":[{"id":"zmlfxoKhavA","t":"CareerRide: TCS NQT passage recall explained"},{"id":"RMHxSpu_bPA","t":"CareerRide: Passage recall tips: the CARE method"}],"r":[{"t":"IndiaBix: Reading comprehension practice","u":"https://www.indiabix.com/verbal-ability/comprehension/"}],"x":[{"t":"Read 1 passage for 2 minutes, close it, and write the main idea in 3 lines."}],"note":"","n":36},{"ph":2,"top":"Passage recall practice and email writing","v":[{"id":"DrDormsm4xo","t":"CareerRide: Passage recall practice set 1"},{"id":"qBD5VLplb1k","t":"CareerRide: TCS NQT email writing guide (in case it appears)"}],"r":[{"t":"PrepInsta: TCS NQT passage ordering","u":"https://prepinsta.com/tcs-nqt/placement-papers/english-verbal/passage-ordering/"},{"t":"PrepInsta: TCS NQT email writing","u":"https://prepinsta.com/tcs-nqt/placement-papers/email-writing/"}],"x":[{"t":"Do 2 passages from the practice set. Then write one short formal email (greeting, purpose, 3 points, closing) in 8 minutes."}],"note":"","n":37},{"ph":2,"top":"Verbal test","v":[],"r":[{"t":"IndiaBix: Online verbal ability test","u":"https://www.indiabix.com/online-test/verbal-ability-test/"}],"x":[{"t":"Take one online verbal test with a 25 minute timer. Write the score with the other two."}],"note":"End of verbal. Verbal is the quickest section to gain marks, so do not rush it.","q":1,"n":38},{"ph":3,"top":"Timed numerical round (TCS style)","v":[],"r":[{"t":"IndiaBix: Online aptitude test","u":"https://www.indiabix.com/online-test/aptitude-test/"}],"x":[{"t":"20 questions in 25 minutes. Skip anything over 90 seconds and come back. Then redo every wrong one without a timer."}],"note":"","q":1,"n":39},{"ph":3,"top":"Timed reasoning and verbal rounds","v":[],"r":[{"t":"IndiaBix: Online logical reasoning test","u":"https://www.indiabix.com/online-test/logical-reasoning-test/"},{"t":"IndiaBix: Online verbal ability test","u":"https://www.indiabix.com/online-test/verbal-ability-test/"}],"x":[{"t":"Reasoning: 20 questions in 25 minutes."},{"t":"Verbal: 25 questions in 25 minutes."}],"note":"This day runs a bit over 45 minutes. Do it on a free evening.","q":1,"n":40},{"ph":3,"top":"Advanced quant and reasoning","v":[],"r":[{"t":"PrepInsta: TCS NQT advanced quantitative questions","u":"https://prepinsta.com/tcs-nqt/placement-papers/advance/quantitative-aptitude/"},{"t":"PrepInsta: TCS NQT advanced reasoning questions","u":"https://prepinsta.com/tcs-nqt/placement-papers/advance/reasoning-ability/"}],"x":[{"t":"15 questions in 25 minutes. These are harder. Aim for 8 or more, guess the rest."}],"note":"The advanced part decides Digital and Prime. Ninja needs a good foundation score.","q":1,"n":41},{"ph":3,"top":"Weekly review (light day)","v":[],"r":[],"x":[{"t":"Look at your scores and redo your weakest topic."},{"t":"Read your Formula Sheet once."}],"note":"Light day. 20 to 30 minutes is enough, but do not skip it.","n":42},{"ph":3,"top":"Full foundation mock","v":[],"r":[{"t":"PrepInsta: TCS NQT full mocks","u":"https://prepinsta.com/tcs-nqt/placement-papers/full-mocks/"},{"t":"PrepInsta: TCS NQT previous papers and questions","u":"https://prepinsta.com/tcs-nqt/tcs-nqt-placement-papers-and-questions/"}],"x":[{"t":"Sit like the real test: Verbal 25 min, Reasoning 25 min, Numerical 25 min, no breaks, no phone."}],"note":"75 minutes. Do it on a weekend morning, the same time your test may be.","q":1,"n":43},{"ph":3,"top":"Fix your weak spots","v":[],"r":[{"t":"PrepInsta: TCS NQT coding questions (look only)","u":"https://prepinsta.com/tcs-nqt/placement-papers/coding-questions/"}],"x":[{"t":"Pick your 3 weakest topics from all scores. Redo 10 questions each."},{"t":"Read 2 TCS coding questions so the coding section is not a surprise. Your DSA plan covers the solving."}],"note":"","q":1,"n":44},{"ph":3,"top":"Test-day plan and light revision","v":[],"r":[],"x":[{"t":"Read your full Formula Sheet once, slowly."},{"t":"Pack: admit card, photo ID, 2 pens. Check the test time and centre (or system check if online)."},{"t":"Sleep early. No new topics today."}],"note":"Test day: 1) Easy questions first. 2) Never leave a blank, there is no negative marking. 3) You cannot go back after a section ends, so use every minute. 4) Do not switch tabs or windows, the test can end.","q":1,"n":45}];
+const PHASES = ["Numerical ability", "Reasoning ability", "Verbal ability", "Mocks and test day"];
+const KEY = "apt45.v1";
+let st = {t:{}, start:"", ph:-1, hide:false};
+try { st = Object.assign(st, JSON.parse(localStorage.getItem(KEY) || "{}")); } catch(e) {}
+const save = () => { try { localStorage.setItem(KEY, JSON.stringify(st)); } catch(e) {} };
+const esc = s => String(s).replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const isDes = d => !!d.q;
+const isRev = d => d.top.startsWith("Weekly review");
+
+function items(d){
+  const a = [];
+  d.v.forEach((x,i)=>a.push("v"+d.n+"-"+i));
+  d.r.forEach((x,i)=>a.push("r"+d.n+"-"+i));
+  d.x.forEach((x,i)=>a.push("x"+d.n+"-"+i));
+  return a;
+}
+function dateOf(n){
+  if (!st.start) return null;
+  const t = new Date(st.start + "T00:00:00");
+  if (isNaN(t)) return null;
+  t.setDate(t.getDate() + n - 1);
+  return t;
+}
+const fmt = t => t.toLocaleDateString("en-IN", {weekday:"short", day:"numeric", month:"short"});
+const vurl = v => "https://www.youtube.com/watch?v=" + encodeURIComponent(v.id) + (v.s ? "&t=" + v.s + "s" : "");
+
+function render(){
+  const L = document.getElementById("list");
+  let h = "", lastPh = -1;
+  DATA.forEach(d => {
+    if (st.ph >= 0 && d.ph !== st.ph) return;
+    if (d.ph !== lastPh){
+      const ds = DATA.filter(x=>x.ph===d.ph);
+      h += `<div class="ph"><span>${esc(PHASES[d.ph])}</span><span>Days ${ds[0].n} to ${ds[ds.length-1].n}</span></div>`;
+      lastPh = d.ph;
+    }
+    const dt = dateOf(d.n);
+    let body = "";
+    if (d.v.length) body += `<div class="sec"><h4>Watch</h4>` + d.v.map((v,i)=>`<label class="it" data-k="v${d.n}-${i}"><input type="checkbox"><a href="${esc(vurl(v))}" target="_blank" rel="noopener">${esc(v.t)}</a></label>`).join("") + `</div>`;
+    if (d.r.length) body += `<div class="sec"><h4>Practice</h4>` + d.r.map((r,i)=>`<label class="it" data-k="r${d.n}-${i}"><input type="checkbox"><a href="${esc(r.u)}" target="_blank" rel="noopener">${esc(r.t)}</a></label>`).join("") + `</div>`;
+    if (d.x.length) body += `<div class="sec"><h4>Do</h4>` + d.x.map((x,i)=>`<label class="it" data-k="x${d.n}-${i}"><input type="checkbox"><span class="tx">${esc(x.t)}</span></label>`).join("") + `</div>`;
+    if (d.note) body += `<div class="sec"><div class="note">${esc(d.note)}</div></div>`;
+    const tag = isRev(d) ? '<span class="tag">Review</span>' : (d.q ? '<span class="tag">Mock</span>' : "");
+    h += `<details class="day" id="day${d.n}" data-n="${d.n}"><summary><span class="dn">Day ${d.n}</span><span class="dt">${esc(d.top)}${dt?`<small>${fmt(dt)}</small>`:""}</span>${tag}<span class="cnt"></span></summary>${body}</details>`;
+  });
+  L.innerHTML = h;
+  L.querySelectorAll("label.it").forEach(lab => {
+    const k = lab.dataset.k, cb = lab.querySelector("input");
+    cb.checked = !!st.t[k];
+    cb.addEventListener("change", () => { if (cb.checked) st.t[k] = 1; else delete st.t[k]; save(); refresh(); });
+  });
+  document.body.classList.toggle("hide-done", !!st.hide);
+  refresh();
+}
+
+function refresh(){
+  let dd=0, vi=0, rd=0, ds=0;
+  DATA.forEach(d => {
+    const its = items(d), got = its.filter(k=>st.t[k]).length, full = its.length && got===its.length;
+    if (full){ dd++; if (isDes(d)) ds++; }
+    d.v.forEach((x,i)=>{ if (st.t["v"+d.n+"-"+i]) vi++; });
+    d.r.forEach((x,i)=>{ if (st.t["r"+d.n+"-"+i]) rd++; });
+    const el = document.getElementById("day"+d.n);
+    if (el){
+      el.classList.toggle("full", !!full);
+      el.querySelector(".cnt").textContent = got + "/" + its.length;
+      el.querySelectorAll("label.it").forEach(l => l.classList.toggle("ck", !!st.t[l.dataset.k]));
+    }
+  });
+  document.getElementById("sDays").textContent = dd;
+  document.getElementById("sVid").textContent = vi;
+  document.getElementById("sRead").textContent = rd;
+  document.getElementById("sDes").textContent = ds;
+  document.getElementById("bar").style.width = (dd/DATA.length*100).toFixed(1) + "%";
+  markToday();
+}
+function todayN(){
+  if (!st.start) return null;
+  const s = new Date(st.start + "T00:00:00"), now = new Date();
+  now.setHours(0,0,0,0);
+  const n = Math.round((now - s)/86400000) + 1;
+  return (n>=1 && n<=DATA.length) ? n : null;
+}
+function markToday(){
+  document.querySelectorAll("details.day.today").forEach(e=>e.classList.remove("today"));
+  const n = todayN();
+  if (n){ const el = document.getElementById("day"+n); if (el) el.classList.add("today"); }
+}
+function chips(){
+  const c = document.getElementById("chips");
+  const all = [["All",-1]].concat(PHASES.map((p,i)=>[p,i]));
+  c.innerHTML = all.map(([p,i])=>`<button data-ph="${i}" class="${st.ph===i?"on":""}">${esc(p)}</button>`).join("");
+  c.querySelectorAll("button").forEach(b => b.onclick = () => { st.ph = +b.dataset.ph; save(); chips(); render(); });
+}
+function startWarn(){
+  const w = document.getElementById("startWarn");
+  if (!st.start){ w.textContent = "Tip: start on a Monday, so review days land on Sundays."; return; }
+  const t = new Date(st.start + "T00:00:00");
+  w.textContent = (t.getDay() !== 1) ? "Not a Monday. That is fine, review days will just fall on other days." : "";
+}
+
+document.getElementById("start").value = st.start || "";
+document.getElementById("start").addEventListener("change", e => { st.start = e.target.value; save(); startWarn(); render(); });
+document.getElementById("goBtn").onclick = () => {
+  let n = todayN();
+  if (!n){ const d = DATA.find(d => items(d).some(k=>!st.t[k])); n = d ? d.n : DATA.length; }
+  if (st.ph >= 0 && DATA[n-1].ph !== st.ph){ st.ph = -1; save(); chips(); render(); }
+  const el = document.getElementById("day"+n);
+  if (el){ el.open = true; el.scrollIntoView({behavior:"smooth", block:"start"}); }
+};
+const hb = document.getElementById("hideBtn");
+const hbSync = () => { hb.classList.toggle("on", !!st.hide); hb.textContent = st.hide ? "Show done days" : "Hide done days"; };
+hb.onclick = () => { st.hide = !st.hide; save(); hbSync(); document.body.classList.toggle("hide-done", st.hide); };
+hbSync();
+const bk = document.getElementById("bk"), bkText = document.getElementById("bkText"), bkMsg = document.getElementById("bkMsg"), bkApply = document.getElementById("bkApply");
+document.getElementById("backupBtn").onclick = () => {
+  bk.style.display = "block"; bkApply.style.display = "none";
+  bkMsg.textContent = "Copy this code and keep it somewhere safe (notes app, WhatsApp to yourself).";
+  bkText.value = btoa(unescape(encodeURIComponent(JSON.stringify({t:st.t, start:st.start}))));
+  bkText.select();
+};
+document.getElementById("restoreBtn").onclick = () => {
+  bk.style.display = "block"; bkApply.style.display = "inline-block";
+  bkMsg.textContent = "Paste your backup code, then press Load. This replaces the ticks on this device.";
+  bkText.value = ""; bkText.focus();
+};
+bkApply.onclick = () => {
+  try {
+    const o = JSON.parse(decodeURIComponent(escape(atob(bkText.value.trim()))));
+    if (!o || typeof o.t !== "object") throw 0;
+    st.t = o.t; st.start = o.start || ""; save();
+    document.getElementById("start").value = st.start; startWarn(); render();
+    bkMsg.textContent = "Loaded. Your ticks are back.";
+  } catch(e) { bkMsg.textContent = "That code did not work. Copy the whole code and try again."; }
+};
+document.getElementById("bkClose").onclick = () => { bk.style.display = "none"; };
+const rb = document.getElementById("resetBtn"); let armed = false;
+rb.onclick = () => {
+  if (!armed){ armed = true; rb.textContent = "Sure? Press again to erase all ticks"; setTimeout(()=>{ armed=false; rb.textContent="Reset"; }, 4000); return; }
+  st.t = {}; save(); armed = false; rb.textContent = "Reset"; render();
+};
+startWarn(); chips(); render();
+</script>
+</body>
+</html>
